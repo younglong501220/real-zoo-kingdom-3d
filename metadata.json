@@ -1,6 +1,5 @@
 {
-  "name": "3D 懷舊動物王國",
-  "description": "以 Three.js 打造的 3D 懷舊動物王國模擬經營網頁遊戲，支援多種生態環境、多款體素動物、遊客 AI 與點擊 3D 物件清除退款模式。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "3D 寫實動物王國 | Real Zoo Kingdom",
+  "description": "原創 Three.js 3D 動物園模擬經營（寫實版）：多種生態環境、立體動物、遊客 AI 與點擊 3D 物件互動。",
+  "requestFramePermissions": []
 }
